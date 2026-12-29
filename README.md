@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="IBM_SKILLS_BUILD — Project Banner" />
+</p>
+
 # IBM SkillsBuild — Data Analysis Notebook
 
 ## Detailed Summary
